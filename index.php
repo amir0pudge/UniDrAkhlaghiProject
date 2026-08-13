@@ -1,12 +1,14 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>سامانه آموزشی دکتر شمیرانی</title>
+  <title>سامانه آموزشی دکتر اخلاقی</title>
   <meta name="description" content="سامانه آموزشی استاد با پنل دانشجو، ورود استاد، درس‌ها، منابع، گفتگو و ارسال تمرین">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
+
 <body>
   <div class="bg-orb orb-one"></div>
   <div class="bg-orb orb-two"></div>
@@ -17,7 +19,7 @@
       <a class="brand" href="#top">
         <span class="brand-logo">د</span>
         <span>
-          <strong>دکتر شمیرانی</strong>
+          <strong>دکتر اخلاقی</strong>
           <small>سامانه آموزشی کلاس‌ها</small>
         </span>
       </a>
@@ -37,9 +39,10 @@
     <section class="hero section-space">
       <div class="container hero-grid">
         <div class="hero-content fade-up">
-          <p class="eyebrow">سامانه آموزشی دکتر شمیرانی</p>
+          <p class="eyebrow">سامانه آموزشی دکتر اخلاقی</p>
           <h1>دسترسی مرتب به کلاس‌ها، منابع آموزشی و تمرین‌ها</h1>
-          <p class="hero-text">دانشجویان در این سامانه می‌توانند درس‌های فعال، جزوه‌ها، ارائه‌های آنلاین و تاپیک‌های هفتگی تعریف‌شده توسط استاد را مشاهده کنند و فایل تمرین خود را برای بررسی ارسال کنند.</p>
+          <p class="hero-text">دانشجویان در این سامانه می‌توانند درس‌های فعال، جزوه‌ها، ارائه‌های آنلاین و تاپیک‌های
+            هفتگی تعریف‌شده توسط استاد را مشاهده کنند و فایل تمرین خود را برای بررسی ارسال کنند.</p>
           <div class="hero-actions">
             <a href="#student-panel" class="btn primary">ورود به بخش دانشجو</a>
             <a href="admin/" class="btn secondary">ورود استاد</a>
@@ -53,9 +56,9 @@
 
         <aside class="professor-card fade-up delay-one">
           <div class="portrait-ring">
-            <div class="portrait">د.ش</div>
+            <div class="portrait">د.ا</div>
           </div>
-          <h2>دکتر شمیرانی</h2>
+          <h2>دکتر اخلاقی</h2>
           <p>عضو هیئت علمی گروه مهندسی کامپیوتر</p>
           <ul>
             <li><span>ایمیل</span><b>professor@university.ac.ir</b></li>
@@ -77,7 +80,7 @@
         <span>پنل استاد</span>
         <h2>تعریف و مدیریت</h2>
         <p>تعریف درس، جزوه، ارائه، تکلیف، تاپیک هفتگی و مشاهده تمرین‌های دانشجویان فقط با ورود استاد امکان‌پذیر است.</p>
-        <b>ورود استاد  </b>
+        <b>ورود استاد </b>
       </a>
     </section>
 
@@ -94,7 +97,8 @@
       <div class="container">
         <p class="eyebrow">پنل دانشجو</p>
         <h2>دسترسی دانشجو فقط به بخش‌های آموزشی عمومی</h2>
-        <p>دانشجو می‌تواند منابع و تاپیک‌های تعریف‌شده توسط استاد را ببیند، به گفتگوها پاسخ دهد و تمرین خود را ارسال کند. بخش تعریف و مدیریت فقط در اختیار استاد است.</p>
+        <p>دانشجو می‌تواند منابع و تاپیک‌های تعریف‌شده توسط استاد را ببیند، به گفتگوها پاسخ دهد و تمرین خود را ارسال
+          کند. بخش تعریف و مدیریت فقط در اختیار استاد است.</p>
       </div>
     </section>
 
@@ -147,7 +151,8 @@
         <div class="section-heading sticky-block fade-up">
           <p class="eyebrow">گفتگوی کلاسی</p>
           <h2>تاپیک‌های هفتگی استاد</h2>
-          <p>تاپیک‌های گفتگو توسط استاد از پنل مدیریت تعریف می‌شوند. دانشجویان فقط می‌توانند پاسخ خود را زیر تاپیک‌های موجود ثبت کنند.</p>
+          <p>تاپیک‌های گفتگو توسط استاد از پنل مدیریت تعریف می‌شوند. دانشجویان فقط می‌توانند پاسخ خود را زیر تاپیک‌های
+            موجود ثبت کنند.</p>
           <div class="locked-note">
             <strong>مدیریت تاپیک‌ها</strong>
             <span>ایجاد، حذف و تنظیم تاپیک‌ها فقط در پنل استاد انجام می‌شود.</span>
@@ -169,15 +174,18 @@
         <div class="upload-card fade-up">
           <p class="eyebrow">ارسال تکلیف</p>
           <h2>بارگذاری تمرین دانشجو</h2>
-          <p>پس از انتخاب درس و وارد کردن مشخصات، فایل تمرین در سامانه ثبت می‌شود و فقط استاد در پنل مدیریت آن را مشاهده می‌کند.</p>
+          <p>پس از انتخاب درس و وارد کردن مشخصات، فایل تمرین در سامانه ثبت می‌شود و فقط استاد در پنل مدیریت آن را مشاهده
+            می‌کند.</p>
           <form class="classic-form" id="assignmentForm" enctype="multipart/form-data">
             <label>درس<select name="course_id" id="assignmentCourse" required></select></label>
             <label>عنوان تمرین<input name="assignment_title" type="text" placeholder="مثلاً تمرین ۱" required></label>
             <div class="two-col">
               <label>نام دانشجو<input name="student_name" type="text" placeholder="نام و نام خانوادگی" required></label>
-              <label>شماره دانشجویی<input name="student_number" type="text" placeholder="مثلاً ۴۰۱۱۲۳۴۵۶" required></label>
+              <label>شماره دانشجویی<input name="student_number" type="text" placeholder="مثلاً ۴۰۱۱۲۳۴۵۶"
+                  required></label>
             </div>
-            <label>توضیحات کوتاه<textarea name="note" rows="3" placeholder="توضیحات اختیاری برای استاد"></textarea></label>
+            <label>توضیحات کوتاه<textarea name="note" rows="3"
+                placeholder="توضیحات اختیاری برای استاد"></textarea></label>
             <label class="file-drop" for="homeworkFile">
               <input id="homeworkFile" name="file" type="file" required>
               <span>فایل خود را انتخاب کنید</span>
@@ -203,7 +211,7 @@
   <footer class="footer">
     <div class="container footer-grid">
       <div>
-        <strong>سامانه آموزشی دکتر شمیرانی</strong>
+        <strong>سامانه آموزشی دکتر اخلاقی</strong>
         <p>مدیریت درس‌ها، منابع، گفتگوها و تمرین‌های دانشجویان</p>
       </div>
       <a href="#">بازگشت به بالا ↑</a>
@@ -212,4 +220,5 @@
 
   <script src="assets/js/app.js"></script>
 </body>
+
 </html>

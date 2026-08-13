@@ -327,7 +327,7 @@ if ($loggedIn) {
         <div class="container admin-title-row">
           <div>
             <p class="eyebrow">داشبورد استاد</p>
-            <h1>خوش آمدید دکتر شمیرانی</h1>
+            <h1>خوش آمدید دکتر اخلاقی</h1>
             <p>همه محتوای آموزشی از این بخش تعریف می‌شود و دانشجو فقط به صفحه عمومی و فرم ارسال تمرین دسترسی دارد.</p>
           </div>
           <a href="logout.php" class="btn secondary">خروج از پنل</a>
@@ -363,7 +363,7 @@ if ($loggedIn) {
                 <label>عنوان درس<input name="title" type="text" value="<?= e($editCourse['title'] ?? '') ?>" required></label>
               </div>
               <div class="two-col">
-                <label>نام استاد<input name="teacher" type="text" value="<?= e($editCourse['teacher'] ?? 'دکتر شمیرانی') ?>" required></label>
+                <label>نام استاد<input name="teacher" type="text" value="<?= e($editCourse['teacher'] ?? 'دکتر اخلاقی') ?>" required></label>
                 <label>نیم‌سال<input name="term" type="text" value="<?= e($editCourse['term'] ?? '') ?>" required></label>
               </div>
               <div class="two-col">
